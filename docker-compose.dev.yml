@@ -1,0 +1,15 @@
+services:
+  app-dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: kalkulator-bunga-dev
+    ports:
+      - "5173:5173"
+    volumes:
+      # Bind mount untuk Hot Module Replacement (HMR) tanpa rebuild image
+      - ./src:/app/src
+      - ./index.html:/app/index.html
+      - ./vite.config.js:/app/vite.config.js
+    environment:
+      - CHOKIDAR_USEPOLLING=true

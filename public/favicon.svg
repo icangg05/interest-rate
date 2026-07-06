@@ -1,0 +1,22 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1a2436"/>
+      <stop offset="1" stop-color="#0f1729"/>
+    </linearGradient>
+    <linearGradient id="mark" x1="128" y1="384" x2="392" y2="128" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#34d399"/>
+      <stop offset="1" stop-color="#5eead4"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="1" y="1" width="510" height="510" rx="111" stroke="#34d399" stroke-opacity="0.18" stroke-width="2"/>
+  <!-- garis tren naik -->
+  <path d="M120 344 L216 264 L288 312 L392 176" stroke="url(#mark)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- panah -->
+  <path d="M344 168 L400 168 L400 224" stroke="url(#mark)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- titik data -->
+  <circle cx="120" cy="344" r="17" fill="#0f1729" stroke="url(#mark)" stroke-width="14"/>
+  <circle cx="216" cy="264" r="17" fill="#0f1729" stroke="url(#mark)" stroke-width="14"/>
+  <circle cx="288" cy="312" r="17" fill="#0f1729" stroke="url(#mark)" stroke-width="14"/>
+</svg>
